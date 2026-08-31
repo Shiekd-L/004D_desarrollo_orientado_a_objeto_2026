@@ -56,5 +56,8 @@ public class Main {
     }
 
 
-
+    static void testearcositas(){
+        personaje hacker = new.Hacker();
+        hacker.trabajar;
+    }
 }
